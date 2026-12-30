@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover"
+    />
+    <meta name="theme-color" content="#08131b" />
+    <title>Gully Rush — Night Shift · Midnight Relay</title>
+    <link rel="preload" href="/hero.webp" as="image" />
+    <link
+      rel="preload"
+      href="/title.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link rel="stylesheet" href="/style.css" />
+  </head>
+  <body>
+    <div id="cover"></div>
+    <header>
+      <div class="brand"><i></i><i></i><i></i></div>
+      <span>INDIA &nbsp; / &nbsp; NIGHT SHIFT</span>
+      <div class="tools">
+        <button id="sound" aria-label="Toggle sound"></button
+        ><button id="help" aria-label="How to play">?</button>
+      </div>
+    </header>
+    <main><section class="splash"><h1>Gully<span>Rush</span></h1><small>Loading the city…</small></section></main>
+    <footer>
+      <span class="pin"></span> SIX CITIES <em></em> 36 STOPS <em></em> ENDLESS JOBS
+    </footer>
+    <div id="toast" role="status"></div>
+    <canvas id="world"></canvas>
+    <div id="game" hidden>
+      <div id="look" aria-label="Drag to look around"></div>
+      <button id="map" aria-label="Open city map">
+        <canvas id="mini" width="260" height="260"></canvas>
+      </button>
+      <div id="guide">
+        <div class="routeTop">
+          <span id="ticker"></span><span id="time"></span>
+        </div>
+        <div id="turnline">
+          <div id="compass">
+            <svg viewBox="0 0 24 24" height="26" width="26">
+              <path fill="#ffda64" d="M12 1L22 22L12 17L2 22Z" />
+            </svg>
+          </div>
+          <div><strong id="place"></strong><span id="task"></span></div>
+        </div>
+        <div id="progress"><span></span></div>
+      </div>
+      <div id="options">
+        <button id="view" aria-label="Change camera"></button
+        ><button id="quit" aria-label="Pause and options"></button>
+      </div>
+      <div id="role"></div>
+      <button hidden id="follow">Next rider</button>
+      <div id="count"></div>
+      <div id="tip"></div>
+      <div id="dial">
+        <div><span id="speed"></span> <span id="unit">KM/H</span></div>
+        <div id="fuel"><i></i></div>
+        <span id="streetName"></span>
+      </div>
+      <div id="pad">
+        <div id="stick" aria-label="Steering and throttle joystick">
+          <div id="joy">
+            <i></i><b></b><span></span><em></em>
+            <div id="knob"></div>
+          </div>
+        </div>
+        <button
+          id="switch"
+          data-input="switch"
+          aria-label="Switch bike or on foot"
+        ></button>
+        <div id="right">
+          <button id="gas" data-input="gas" aria-label="Accelerate">
+            <b></b><span>Gas</span>
+          </button>
+          <button id="brake" data-input="brake" aria-label="Brake and reverse">
+            <b></b><span>Brake</span>
+          </button>
+          <button id="drift" data-input="drift" aria-label="Drift">
+            <b></b><span>Drift</span>
+          </button>
+          <button id="jump" data-input="jump" aria-label="Jump">
+            <b></b><span>Jump</span>
+          </button>
+          <button id="nitro" data-input="nitro" aria-label="Boost or sprint">
+            <b></b><span>Boost</span>
+          </button>
+        </div>
+        <button id="use" data-input="use" hidden>Scan</button>
+      </div>
+    </div>
+    <dialog></dialog>
+    <script type="module" src="/app.js"></script>
+  </body>
+</html>
